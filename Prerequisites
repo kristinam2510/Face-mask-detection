@@ -1,0 +1,14 @@
+Dataset- 
+import kagglehub
+# Download latest version
+path = kagglehub.dataset_download("omkargurav/face-mask-dataset")
+print("Path to dataset files:", path)
+                          OR
+link-https://www.kaggle.com/datasets/omkargurav/face-mask-dataset
+
+training model code-
+python fake_news_detector.py --mode train --data news.csv --model logistic --visualize 
+
+testing model code-
+python mask_detector.py
+
